@@ -126,6 +126,6 @@ hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = tr
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
 
--- Discord pass-through
---hl.bind("F8", hl.dsp.pass({ window = "class:^(discord)$" }))
---hl.bind("F7", hl.dsp.pass({ window = "class:^(discord)$" }))
+-- Discord
+hl.bind("F7", hl.dsp.global("discord:discord-toggle-deafen"))
+hl.bind("F8", hl.dsp.global("discord:discord-toggle-mute"))
